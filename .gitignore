@@ -21,3 +21,13 @@ waves.shm/
 .timing_file_*.tif.gz
 uart_lib/
 uart_route.enc.dat/libs/
+
+rx/innovus.logv*
+rx/uart_rx_route.enc.dat/libs/
+rx/timingReports/
+rx/uart_rx_view/
+rx/*.log*
+rx/*.cmd*
+rx/.cadence/
+rx/cds.lib
+rx/hdl.var
